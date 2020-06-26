@@ -19,4 +19,10 @@ Full Command Reference (You must have the Manage Channels permission to use comm
 `th!settings/s channel`. Shows details about the configuration of the given channel.   
 `th!info/i/help/h`. Shows this command list.   
 `th!vote/v`. Shows a link to vote for Thermostat on top.gg.   
-`th!invite/server`. Provides an invite link to Thermostat's support server. Also contains a link to directly invite the bot!   
+`th!invite/server`. Provides an invite link to Thermostat's support server. Also contains a link to directly invite the bot!
+
+
+***
+
+### For the tinkerers who want to run the bot themselves:
+Backend, Thermostat runs using a MySQL database. **The git package includes a .sql file** with the appropriate database design to run Thermostat in. Import the design to your database server, and run Thermostat.
