@@ -17,6 +17,6 @@ Full Command Reference (You must have the Manage Channels permission to use comm
 `th!unmonitorall/unmonall/uma`. Stops ALL your channels from being monitored.   
 
 `th!settings/s channel`. Shows details about the configuration of the given channel.   
-`th!info/i/help/h`. Shows this message.   
+`th!info/i/help/h`. Shows this command list.   
 `th!vote/v`. Shows a link to vote for Thermostat on top.gg.   
 `th!invite/server`. Provides an invite link to Thermostat's support server. Also contains a link to directly invite the bot!   
