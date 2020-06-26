@@ -25,4 +25,4 @@ Full Command Reference (You must have the Manage Channels permission to use comm
 ***
 
 ### For the tinkerers who want to run the bot themselves:
-Backend, Thermostat runs using a MySQL database. **The git package includes a .sql file** with the appropriate database design to run Thermostat in. Import the design to your database server, and run Thermostat.
+Backend, Thermostat runs using a MySQL database. **The git package includes a .sql file** with the appropriate database design to run Thermostat in. Import the design to your database server, and run Thermostat. [Click here](https://stackoverflow.com/questions/17666249/how-do-i-import-an-sql-file-using-the-command-line-in-mysql) for information on how to import a SQL database.
