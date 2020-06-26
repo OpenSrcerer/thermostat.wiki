@@ -1,0 +1,19 @@
+### Thermostat is a bot created with large, active servers in mind, therefore easy to work with and easily customizable. Its' sole purpose is to manage slowmode for you. No need to worry about waves of members giving you and your administration team a headache! Just plug Thermostat in your server, set it up with one simple command - and you're good to go.
+
+Manage how it behaves in each channel: The maximum and minimum slowmodes it can reach. Add whole categories of channels without a fuss.
+
+_If you're an owner of a large server that wants to keep your server free of slowmode management, Thermostat is the bot for you._
+
+Full Command Reference (You must have the Manage Channels permission to use commands):
+
+`th!monitor/mon/m <channels/categories>`. Adds text channels to the slowmode monitoring database.
+`th!unmonitor/unmon/um <channels/categories>`. Removes text channels from the slowmode monitoring database.
+`th!setminimum/setmin/smn <channels/categories> <slowmode>`. Sets the lower bound for the slowmode of the channel.
+`th!setmaximum/setmax/smx <channels/categories> <slowmode>`. Sets the upper bound for the slowmode of the channel.
+`th!getmonitor/getmon/gm`. Shows which channels are currently being monitored in your server.
+`th!unmonitorall/unmonall/uma`. Stops ALL your channels from being monitored.
+
+`th!settings/s channel`. Shows details about the configuration of the given channel.
+`th!info/i/help/h`. Shows this message.
+`th!vote/v`. Shows a link to vote for Thermostat on top.gg.
+`th!invite/server`. Provides an invite link to Thermostat's support server. Also contains a link to directly invite the bot!
