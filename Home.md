@@ -5,6 +5,8 @@ Manage how it behaves in each channel: The maximum and minimum slowmodes it can 
 
 _If you're an owner of a large server that wants to keep your server free of slowmode management, Thermostat is the bot for you._
 
+***
+
 Full Command Reference (You must have the Manage Channels permission to use commands):
 
 `th!monitor/mon/m <channels/categories>`. Adds text channels to the slowmode monitoring database.   
