@@ -1,4 +1,5 @@
 ### Thermostat is a bot created with large, active servers in mind, therefore easy to work with and easily customizable. Its' sole purpose is to manage slowmode for you. No need to worry about waves of members giving you and your administration team a headache! Just plug Thermostat in your server, set it up with one simple command - and you're good to go.
+### To set up, all you have to do is use the th!monitor command (see below). It is that straightforward!
 
 Manage how it behaves in each channel: The maximum and minimum slowmodes it can reach. Add whole categories of channels without a fuss.
 
