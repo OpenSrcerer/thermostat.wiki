@@ -15,8 +15,9 @@ Full Command Reference (You must have the Manage Channels permission to use comm
 `th!setmaximum/setmax/smx <channels/categories> <slowmode>`. Sets the upper bound for the slowmode of the channel.   
 `th!getmonitor/getmon/gm`. Shows which channels are currently being monitored in your server.   
 `th!unmonitorall/unmonall/uma`. Stops ALL your channels from being monitored.   
-
 `th!settings/s channel`. Shows details about the configuration of the given channel.   
+
+`th!prefix OR @Thermostat prefix`. Manages thermostat's prefix in the server.   
 `th!info/i/help/h`. Shows this command list.   
 `th!vote/v`. Shows a link to vote for Thermostat on top.gg.   
 `th!invite/server`. Provides an invite link to Thermostat's support server. Also contains a link to directly invite the bot!
