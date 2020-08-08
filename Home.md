@@ -15,7 +15,8 @@ Full Command Reference (You must have the Manage Channels permission to use comm
 `th!setmaximum/setmax/smx <channels/categories> <slowmode>`. Sets the upper bound for the slowmode of the channel.   
 `th!getmonitor/getmon/gm`. Shows which channels are currently being monitored in your server.   
 `th!unmonitorall/unmonall/uma`. Stops ALL your channels from being monitored.   
-`th!settings/s channel`. Shows details about the configuration of the given channel.   
+`th!settings/s [channel]`. Shows details about the configuration of the given channel.  
+`th!sensitivity/sens [channel] <sensitivity>`. Sets the sensitivity level for the channel. Requires a value between -10 and 10, you may use decimal numbers. The higher the sensitivity, the easier for Thermostat to initiate slowmode. Default value: 0.  
 
 `th!prefix OR @Thermostat prefix`. Manages thermostat's prefix in the server.   
 `th!info/i/help/h`. Shows this command list.   
