@@ -7,7 +7,7 @@ _If you're an owner of a large server that wants to keep your server free of slo
 
 ***
 
-Full Command Reference (You must have the Manage Channels permission to use commands):
+### Full Command Reference:
 
 `th!monitor/mn <channels/categories>`. Adds text channels to the slowmode monitoring database.   
 `th!unmonitor/um <channels/categories>`. Removes text channels from the slowmode monitoring database.   
