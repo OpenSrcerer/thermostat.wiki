@@ -38,10 +38,10 @@ Sets the sensitivity level for the channel. Requires a value between -10 and 10,
 
 ## Chart
 `th!chart/ch <charttype>`.  
-Shows an informational menu about charts, to visualize the activity of your channels.  
+Shows an informational menu about charts, to visualize the activity of your channels. Thermostat currently supports one chart, Slowmode Frequency (slowfreq).
 ## Prefix
 `th!prefix/px OR @Thermostat prefix/px`.  
-Manages thermostat's prefix in the server.   
+Manages Thermostat's prefix in the server.   
 ## Info
 `th!info/io/help/hp [command]`.  
 Shows this command list.   
