@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-Bonkers#6969 built the Thermostat app as an Open Source app. This SERVICE is provided by Bonkers#6969 at no cost and is intended for use as is.
+OpenSrcerer built the Thermostat app as an Open Source app. This SERVICE is provided by OpenSrcerer at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
