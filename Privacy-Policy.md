@@ -36,6 +36,6 @@ I may update our Privacy Policy from time to time. Thus, you are advised to revi
 
 This policy is effective as of 2020-07-30
 
-**Contact Us**
+## Contact Us
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to open an issue on our github repository or join our Discord server discord.gg/FnPb4nM.
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to open an issue on our GitHub repository or join our Discord server discord.gg/FnPb4nM.
