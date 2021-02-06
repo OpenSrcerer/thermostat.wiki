@@ -3,8 +3,7 @@
 
 * [Setting Up](https://github.com/OpenSrcerer/thermostat/wiki/Setting-Up)
 * [Getting Started With Commands](https://github.com/OpenSrcerer/thermostat/wiki/Getting-Started-With-Commands)
-* [Command Syntax & Examples](https://github.com/OpenSrcerer/thermostat/wiki/Command-Syntax-&-Examples)
-* [Command List & Description](https://github.com/OpenSrcerer/thermostat/wiki/Command-List-&-Description)
+* [Command List & Examples](https://github.com/OpenSrcerer/thermostat/wiki/Command-Syntax-&-Examples)
 * [FAQ](https://github.com/OpenSrcerer/thermostat/wiki/FAQ)
 * [Troubleshooting](https://github.com/OpenSrcerer/thermostat/wiki/Troubleshooting)
 * [Privacy Policy](https://github.com/OpenSrcerer/thermostat/wiki/Privacy-Policy)
