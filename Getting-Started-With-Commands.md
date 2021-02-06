@@ -1,6 +1,8 @@
-## Thermostat's command system was highly inspired by **Linux command lines**. If you have worked with them before, you will find yourself at home. But even if you have not, the system is quite intuitive. Thermostat's commands are comprised of four different parts:
+## Thermostat's commands are comprised of four different parts:
 
 ![Thermostat's Command Format](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/format.png)
+
+Thermostat's command system was highly inspired by **Linux command lines**. If you have worked with them before, you will find yourself at home. But even if you have not, the system is quite intuitive. 
 
 * ### Prefix - The Prefix is what separates Thermostat from seeing regular words as commands. It is the first part of an action that precedes the command.
 * ### Command - The name of the command that you want to execute. You can find a list of these here.
