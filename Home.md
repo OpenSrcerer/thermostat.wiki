@@ -1,6 +1,10 @@
-### Thermostat is a bot created with large and active servers in mind, therefore it is easy to work with and highly customizable. Its' main purpose is to manage slowmode for you, but it comes with extra features to help you run your server! No need to worry about waves of members giving you and your administration team a headache. Just plug Thermostat in your server, set it up with one simple command - and you're good to go.
-### To set up, all you have to do is use the th!monitor command (see below). It is that straightforward!
+### Hello there! Welcome to Thermostat's Wiki, the place you need to be if you have questions. 
+### Please refer to the one of the sections below to get to know more about Thermostat:
 
-Manage how it behaves in each channel: The maximum and minimum slowmodes it can reach. Add whole categories of channels without a fuss.
-
-_If you're an owner of a large server that wants to keep your server free of slowmode management, Thermostat is the bot for you._
+* [Setting Up](https://github.com/OpenSrcerer/thermostat/wiki/Setting-Up)
+* [Getting Started With Commands](https://github.com/OpenSrcerer/thermostat/wiki/Getting-Started-With-Commands)
+* [Command Syntax & Examples](https://github.com/OpenSrcerer/thermostat/wiki/Command-Syntax-&-Examples)
+* [Command List & Description](https://github.com/OpenSrcerer/thermostat/wiki/Command-List-&-Description)
+* [FAQ](https://github.com/OpenSrcerer/thermostat/wiki/FAQ)
+* [Troubleshooting](https://github.com/OpenSrcerer/thermostat/wiki/Troubleshooting)
+* [Privacy Policy](https://github.com/OpenSrcerer/thermostat/wiki/Privacy-Policy)
