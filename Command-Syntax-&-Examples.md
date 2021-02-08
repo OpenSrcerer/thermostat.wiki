@@ -1,4 +1,4 @@
-# Switches marked in [] are mandatory! 
+# Switches marked in [] are mandatory!
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/monitoring.png)
 
 ## Caching Size - `csize`
@@ -12,8 +12,8 @@ _**Description:**_ _Caching Size_ represents the number of messages that need to
 ## Monitor - `monitor`
 _**Command Purpose:**_ Monitor or unmonitor channels in your Guild.
 _**Switches**_:  
-* `--on` → Enable monitoring.
-* `--off` → Disable monitoring.
+* `[--on]` → Enable monitoring.
+* `[--off]` → Disable monitoring.
 * `-c [channel1/category1] [channel2/category2] ...` → Specify the channels or categories to monitor.
 * `--all` → Perform this action to ALL the channels in your Guild.  
 
@@ -49,8 +49,8 @@ _**Description:**_ When you set slowmode bounds, the automatic slowmode Thermost
 ## [EXPERIMENTAL] Filter - `filter`
 _**Command Purpose:**_ Enables/Disables the inappropriate language filter for a channel.
 _**Switches**_:  
-* `--on` → Enable filtering.
-* `--off` → Disable filtering.
+* `[--on]` → Enable filtering.
+* `[--off]` → Disable filtering.
 * `-c <channel1/category1> <channel2/category2> ...` → Specify the channels or categories to filter.
 * `--all` → Perform this action to ALL the channels in your Guild.  
 
@@ -60,7 +60,7 @@ _**Description:**_ Just like Monitoring, Filtering will make Thermostat constant
 ## Chart - `chart`
 _**Command Purpose:**_ Shows different charts about your Guild.
 _**Switches**_:  
-* `--type` → Type of chart to show.
+* `[--type]` → Type of chart to show.
 * `-c <channel1/category1> <channel2/category2> ...` → Specify the channels or categories _for charts that support multiple channels_.
 
 | Chart Type | Description | Multiple Channels |
@@ -90,8 +90,22 @@ _**Description:**_ Post an embed that shows the settings about a channel (Monito
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/other.png) 
 
 ## Prefix - `prefix`
-Manages Thermostat's prefix in the server.     
+_**Command Purpose:**_ Manages Thermostat's prefix in the server.  
+_**Switches**_:  
+* `-p <prefix>` → Specify a new prefix for your guild.
+* `--reset` → Reset Thermostat's prefix to the default.
+
+_**Description:**_ Post an embed that shows the settings about a channel (Monitoring/Filtering/Sensitivity/Bounds).
+### Default value: _th!_
 ## Vote - `vote`
-Shows links to vote for Thermostat on different bot listing sites. Thank you for your support! 
+_**Command Purpose:**_ Shows links to vote for Thermostat on different bot listing sites. Thank you for your support!  
+_**Switches**_:  
+* None.
+
+_**Description:**_ Post an embed that contains links to bot listing sites where you can find Thermostat on.
 ## Invite - `invite`
-Provides an invite link to Thermostat's support server. Also contains a link to directly invite the bot!
+_**Command Purpose:**_ Gets an invite link for Thermostat.  
+_**Switches**_:  
+* None.
+
+_**Description:**_ Provides an invite link to Thermostat's support server. Also contains a link to directly invite the bot!
