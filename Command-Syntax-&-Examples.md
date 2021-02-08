@@ -1,4 +1,4 @@
-# Switches marked in [] are mandatory!
+# Switches marked in [] are mandatory! 
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/monitoring.png)
 
 ## Caching Size - `csize`
@@ -8,7 +8,7 @@ _**Switches**_:
 * `-c <channel1/category1> <channel2/category2> ...` → Specify the channels or categories to modify.
 
 _**Description:**_ _Caching Size_ represents the number of messages that need to be sent before Thermostat adjusts the slowmode of a channel. The default caching size is 10, meaning that Thermostat will change the slowmode every 10 messages. Using this command, you can change the caching size to a number sitting inclusively between 5 and 100.  
-**Default value: _10_**
+### Default value: _10_
 ## Monitor - `monitor`
 _**Command Purpose:**_ Monitor or unmonitor channels in your Guild.
 _**Switches**_:  
@@ -24,8 +24,18 @@ _**Switches**_:
 * `[-s] <sensitivity>` → New value of sensitivity to set.
 * `-c <channel1/category1> <channel2/category2> ...` → Specify the channels or categories to modify.
 
-_**Description:**_ The sensitivity for a channel is a specific value that shows how easily Thermostat responds to many messages coming in. The higher the sensitivity, the easier for Thermostat to increase slowmode. Setting the value to a number larger than one will expand the limits of increasing slowmode by a factor of that number. If the sensitivity is 4, slowmode will kick in 4 times as fast as the default. However, if the sensitivity is 0.5, it will kick in half as fast as the default, quarter as fast if the sensitivity is 0.25, etc.  
-**Default value: _1_**
+_**Description:**_ The sensitivity for a channel is a specific value that shows how easily Thermostat responds to many messages coming in. The higher the sensitivity, the easier for Thermostat to increase slowmode. Setting the value to a number larger than one will expand the limits of increasing slowmode by a factor of that number. View the table below for an example.
+
+| Sensitivity | Time to enable slowmode compared to default |
+| ------------- | ------------- |
+| 0.25 | Quarter as fast |
+| 0.5  | Half as fast |
+| 2  | Twice as fast |
+| 4  | Four times as fast |
+
+The sensitivity you pick doesn't have to be from this table! Experiment and find the one suitable for you.
+
+### Default value: _1_
 ## Set Bounds - `setbounds`
 _**Command Purpose:**_ Sets the upper and lower bounds for the slowmode of the channel.  
 _**Switches**_:  
@@ -36,18 +46,46 @@ _**Switches**_:
 _**Description:**_ When you set slowmode bounds, the automatic slowmode Thermostat will apply will stay within the bounds you have set.
 
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/utility.png)
-## Filter - `filter`
-**[EXPERIMENTAL]** Enables/Disables curse-word filtering for a channel.
+## [EXPERIMENTAL] Filter - `filter`
+_**Command Purpose:**_ Enables/Disables the inappropriate language filter for a channel.
+_**Switches**_:  
+* `--on` → Enable filtering.
+* `--off` → Disable filtering.
+* `-c <channel1/category1> <channel2/category2> ...` → Specify the channels or categories to filter.
+* `--all` → Perform this action to ALL the channels in your Guild.  
+
+_**Description:**_ Just like Monitoring, Filtering will make Thermostat constantly keep an eye on the channel. However, with Filtering enabled, Thermostat will delete an inappropriate as soon as it is sent and will replace it with a Webhook message, matching the author's profile picture, nickname, with the inappropriate words removed.
 
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/informational.png)
 ## Chart - `chart`
-Shows an informational menu about charts, to visualize the activity of your channels. Thermostat currently supports one chart, Slowmode Frequency (slowfreq).
+_**Command Purpose:**_ Shows different charts about your Guild.
+_**Switches**_:  
+* `--type` → Type of chart to show.
+* `-c <channel1/category1> <channel2/category2> ...` → Specify the channels or categories _for charts that support multiple channels_.
+
+| Chart Type | Description | Multiple Channels |
+| ------------- | ------------- | ------------- |
+| slowfreq | Shows how many times your channels have been slowmoded | No |
+
+_**Description:**_ Thermostat collects non-sensitive data about your channel which can be displayed at your convenience in a stylish way. This is the way to access that data.
 ## Get Monitor - `getmonitor`
-Shows which channels are currently being monitored or filtered in your server.   
+_**Command Purpose:**_ Retrieve a list of channels that are being Monitored or Filtered.  
+_**Switches**_:  
+* None
+
+_**Description:**_ Get Thermostat to post an Embed containing a list of Monitored and Filtered messages.
 ## Info - `info`
-Shows this command list. 
+_**Command Purpose:**_ Post an interactive reaction help menu.  
+_**Switches**_:  
+* `--type <commandname>` → Type of command to show specific information about. Commandname can be the name of any of these commands.
+
+_**Description:**_ Post a reaction help menu. Navigate the menu by reacting to the message.
 ## Settings - `settings`
-Shows details about the configuration of the given channel, such as if it's currently being monitored or filtered, the bounds you have provided, etc. 
+_**Command Purpose:**_ Show settings for a specific channel.  
+_**Switches**_:  
+* `-c <channel>` → Specify the channel to retrieve settings for.
+
+_**Description:**_ Post an embed that shows the settings about a channel (Monitoring/Filtering/Sensitivity/Bounds).
 
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/other.png) 
 
