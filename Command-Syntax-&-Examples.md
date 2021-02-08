@@ -1,9 +1,13 @@
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/monitoring.png)
 
 ## Caching Size - `csize`
-_Caching Size_ represents the number of messages that need to be sent before Thermostat adjusts the slowmode of a channel. **The default caching size is 10**, meaning that Thermostat will change the slowmode every 10 messages. You can change this using 
+_**Command Purpose:**_ Sets the Caching Size for your guild.  
+_**Switches**_:  
+* 
+*   
+_**Description:**_ _Caching Size_ represents the number of messages that need to be sent before Thermostat adjusts the slowmode of a channel. **The default caching size is 10**, meaning that Thermostat will change the slowmode every 10 messages. Using this command, you can change the caching size to a number sitting inclusively between 5 and 100.
 ## Monitor - `monitor`
-
+Monitor one or more channels. Monitoring channels is Thermostat's primary feature.
 ## Sensitivity - `sensitivity`
 Sets the sensitivity level for the channel. Requires a value between -10 and 10, you may use decimal numbers. The higher the sensitivity, the easier for Thermostat to initiate slowmode. Default value: 0.  
 ## Set Bounds - `setbounds`
