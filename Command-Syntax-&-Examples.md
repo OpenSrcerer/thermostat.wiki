@@ -17,7 +17,7 @@ _**Command Purpose:**_ Monitor or unmonitor channels in your Guild.
 _**Switches**_:  
 * `[--on]` → Enable monitoring.
 * `[--off]` → Disable monitoring.
-* `-c [channel1/category1] [channel2/category2] ...` → Specify the channels or categories to monitor.
+* `-c <channel1/category1> <channel2/category2> ...` → Specify the channels or categories to monitor.
 * `--all` → Perform this action to ALL the channels in your Guild.  
 
 _**Description:**_ Monitoring is the primary feature of Thermostat. When you monitor a channel, Thermostat will change the slowmode of the channel if the messages in a channel are being sent at a high rate.
