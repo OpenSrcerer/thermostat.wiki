@@ -4,7 +4,7 @@
 
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/monitoring.png)
 
-## Caching Size - `csize`
+## Caching Size - `setcaching`
 _**Command Purpose:**_ Sets the Caching Size for your Guild.  
 _**Switches**_:  
 * `[-s] <size>` → New value of Caching Size to set.
