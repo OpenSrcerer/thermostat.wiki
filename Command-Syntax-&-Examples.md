@@ -85,7 +85,7 @@ _**Description:**_ Get Thermostat to post an Embed containing a list of Monitore
 ## Info - `info`
 _**Command Purpose:**_ Post an interactive reaction help menu.  
 _**Switches**_:  
-* `--type <commandname>` → Type of command to show specific information about. Commandname can be the name of any of these commands.
+* `-c <commandname>` → Type of command to show specific information about. Commandname can be the name of any of these commands.
 
 _**Description:**_ Post a reaction help menu. Navigate the menu by reacting to the message.
 ## Settings - `settings`
