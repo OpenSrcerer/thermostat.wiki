@@ -4,14 +4,6 @@
 
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/monitoring.png)
 
-## Caching Size - `setcaching`
-_**Command Purpose:**_ Sets the Caching Size for your Guild.  
-_**Switches**_:  
-* `[-s] <size>` → New value of Caching Size to set.
-* `-c <channel1/category1> <channel2/category2> ...` → Specify the channels or categories to modify.
-
-_**Description:**_ _Caching Size_ represents the number of messages that need to be sent before Thermostat adjusts the slowmode of a channel. The default caching size is 10, meaning that Thermostat will change the slowmode every 10 messages. Using this command, you can change the caching size to a number sitting inclusively between 5 and 100.  
-### Default value: _10_
 ## Monitor - `monitor`
 _**Command Purpose:**_ Monitor or unmonitor channels in your Guild.
 _**Switches**_:  
@@ -47,6 +39,15 @@ _**Switches**_:
 * `-c <channel1/category1> <channel2/category2> ...` → Specify the channels to apply this action to.
 
 _**Description:**_ When you set slowmode bounds, the automatic slowmode Thermostat will apply will stay within the bounds you have set.  
+
+## Caching Size - `setcaching`
+_**Command Purpose:**_ Sets the Caching Size for your Guild.  
+_**Switches**_:  
+* `[-s] <size>` → New value of Caching Size to set.
+* `-c <channel1/category1> <channel2/category2> ...` → Specify the channels or categories to modify.
+
+_**Description:**_ _Caching Size_ represents the number of messages that need to be sent before Thermostat adjusts the slowmode of a channel. The default caching size is 10, meaning that Thermostat will change the slowmode every 10 messages. Using this command, you can change the caching size to a number sitting inclusively between 5 and 100.  
+### Default value: _10_
 
 <br><br><br>
 
