@@ -1,4 +1,7 @@
 # Switches marked in [] are mandatory!
+
+<br>
+
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/monitoring.png)
 
 ## Caching Size - `csize`
@@ -43,7 +46,9 @@ _**Switches**_:
 * `[-M] <maximum>` → Set the maximum slowmode bound.
 * `-c <channel1/category1> <channel2/category2> ...` → Specify the channels to apply this action to.
 
-_**Description:**_ When you set slowmode bounds, the automatic slowmode Thermostat will apply will stay within the bounds you have set.
+_**Description:**_ When you set slowmode bounds, the automatic slowmode Thermostat will apply will stay within the bounds you have set.  
+
+<br><br><br>
 
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/utility.png)
 ## [EXPERIMENTAL] Filter - `filter`
@@ -55,6 +60,8 @@ _**Switches**_:
 * `--all` → Perform this action to ALL the channels in your Guild.  
 
 _**Description:**_ Just like Monitoring, Filtering will make Thermostat constantly keep an eye on the channel. However, with Filtering enabled, Thermostat will delete an inappropriate as soon as it is sent and will replace it with a Webhook message, matching the author's profile picture, nickname, with the inappropriate words removed.
+
+<br><br><br>
 
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/informational.png)
 ## Chart - `chart`
@@ -86,6 +93,8 @@ _**Switches**_:
 * `-c <channel>` → Specify the channel to retrieve settings for.
 
 _**Description:**_ Post an embed that shows the settings about a channel (Monitoring/Filtering/Sensitivity/Bounds).
+
+<br><br><br>
 
 ![](https://raw.githubusercontent.com/OpenSrcerer/thermostat/master/img/other.png) 
 
